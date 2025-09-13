@@ -1,0 +1,33 @@
+<div class="register-page d-flex align-items-center justify-content-center">
+  <div class="card register-card shadow-lg">
+    <div class="card-body p-5">
+      <h2 class="text-center mb-4 theme-text">Create Account</h2>
+      <form [formGroup]="registerForm" (submit)="submitRegistration()">
+        <div class="mb-3">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" id="name" class="form-control" placeholder="Enter your full name" formControlName="name">
+        </div>
+
+        <div class="mb-3">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" id="email" class="form-control" placeholder="Enter your email" formControlName="email">
+        </div>
+
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <input type="password" id="password" class="form-control" placeholder="Enter password" formControlName="password">
+        </div>
+
+        <div class="mb-3">
+          <label for="confirm-password" class="form-label">Confirm Password</label>
+          <input type="password" id="confirm-password" class="form-control" placeholder="Confirm password" formControlName="confirm_password">
+        </div>
+
+        <button type="submit" class="btn theme-btn w-100 mt-3">Register</button>
+      </form>
+      <p class="text-center mt-4 mb-0 small">
+        Already have an account? <a href="#" class="theme-link">Login</a>
+      </p>
+    </div>
+  </div>
+</div>

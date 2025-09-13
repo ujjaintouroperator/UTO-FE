@@ -1,0 +1,43 @@
+.timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding: 0;
+  list-style: none;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: $primary-color;
+  }
+
+  li {
+    margin: $spacing-lg 0;
+    padding-left: 60px;
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 10px;
+      top: 10px;
+      width: 20px;
+      height: 20px;
+      background: $accent-color;
+      border-radius: 50%;
+    }
+
+    h3 {
+      color: $dark-color;
+      margin-bottom: $spacing-sm;
+    }
+
+    p {
+      color: $text-color;
+      font-size: 14px;
+    }
+  }
+}

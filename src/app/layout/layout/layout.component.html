@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ujjain Tours — Home</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+  <!-- Your compiled CSS (from styles.scss) -->
+</head>
+<body class="page">
+
+  <!-- NAVBAR -->
+  <header class="nav">
+    <div class="nav-inner container">
+      <a class="brand" href="#">Ujjain<span>TO</span></a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#">Home</a>
+        <a href="#packages">Packages</a>
+        <a href="#categories">Categories</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-cta">
+        <button class="btn btn-ghost" aria-label="Login">Login</button>
+        <button class="btn btn-primary" aria-label="Register">Register</button>
+      </div>
+
+      <button class="hamburger" aria-label="Open menu" id="hamburger">☰</button>
+    </div>
+  </header>
+
+  <!-- MOBILE SIDEDRAWER -->
+  <aside class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="drawer-top">
+      <a class="brand" href="#">Ujjain<span>TO</span></a>
+      <button class="drawer-close" id="drawerClose">✕</button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#">Home</a>
+      <a href="#packages">Packages</a>
+      <a href="#categories">Categories</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#contact">Contact</a>
+      <a class="drawer-cta" href="#">Login</a>
+      <a class="drawer-cta btn-primary" href="#">Register</a>
+    </nav>
+  </aside>
+
+  <!-- HERO -->
+  <main>
+    <section class="hero container" aria-label="Hero">
+      <div class="hero-left">
+        <div class="eyebrow">Featured · Pilgrimage</div>
+        <h1 class="hero-title">Discover meaningful <span>spiritual journeys</span> with comfort & trust</h1>
+        <p class="hero-sub">Handpicked itineraries, verified hotels, and local guides — book with confidence.</p>
+
+        <div class="search glass" role="search" aria-label="Search packages">
+          <label class="sr-only" for="dest">Destination</label>
+          <div class="field">
+            <span class="icon">📍</span>
+            <input id="dest" type="text" placeholder="Destination (Ujjain, Omkareshwar...)">
+          </div>
+
+          <div class="field">
+            <span class="icon">📅</span>
+            <input type="date" aria-label="Travel date">
+          </div>
+
+          <div class="field">
+            <span class="icon">👥</span>
+            <select aria-label="Travellers">
+              <option>2 Travellers</option>
+              <option>1 Traveller</option>
+              <option>3 Travellers</option>
+            </select>
+          </div>
+
+          <button class="btn btn-primary" id="searchBtn">Search</button>
+        </div>
+
+        <div class="trust row">
+          <div class="trust-item"><strong>4.9</strong><span>Avg Rating</span></div>
+          <div class="trust-item"><strong>10k+</strong><span>Bookings</span></div>
+          <div class="trust-item"><strong>250+</strong><span>Packages</span></div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-secondary" href="#packages">Explore Packages</a>
+          <a class="btn btn-ghost" href="#contact">Contact Us</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <!-- Lightweight touch-friendly carousel (not full-screen) -->
+        <section class="carousel" aria-roledescription="carousel" aria-label="Destination highlights" data-autoplay="true" data-interval="4500">
+          <div class="slides" data-slides>
+            <figure class="slide" aria-hidden="false">
+              <img loading="lazy" src="https://picsum.photos/seed/ujjain/1000/600" alt="Ujjain spiritual ghats">
+              <figcaption><strong>Ujjain Pilgrimage</strong><span>3 nights • Temple tours</span></figcaption>
+            </figure>
+            <figure class="slide" aria-hidden="true">
+              <img loading="lazy" src="https://picsum.photos/seed/omkareshwar/1000/600" alt="Omkareshwar river view">
+              <figcaption><strong>Omkareshwar Darshan</strong><span>2 nights • Narmada ghats</span></figcaption>
+            </figure>
+            <figure class="slide" aria-hidden="true">
+              <img loading="lazy" src="https://picsum.photos/seed/maheshwar/1000/600" alt="Maheshwar fort">
+              <figcaption><strong>Maheshwar Escape</strong><span>2 nights • Riverside stay</span></figcaption>
+            </figure>
+          </div>
+
+          <div class="carousel-controls">
+            <button class="prev" aria-label="Previous slide">‹</button>
+            <button class="next" aria-label="Next slide">›</button>
+          </div>
+
+          <div class="carousel-dots" role="tablist" aria-label="Slide dots"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- PACKAGES -->
+    <section id="packages" class="section container">
+      <h2 class="section-title">Featured Packages</h2>
+      <div class="grid cards">
+        <!-- package 1 -->
+        <article class="card package">
+          <div class="media">
+            <img loading="lazy" src="https://picsum.photos/seed/p1/640/420" alt="Ujjain package">
+            <div class="badge">Popular</div>
+          </div>
+          <div class="content">
+            <h3>Ujjain Pilgrimage — 3N</h3>
+            <p class="muted">Mahakaleshwar Temple, local guide, comfortable stay</p>
+            <div class="meta">
+              <div class="price">₹7,499</div>
+              <a class="btn btn-sm btn-primary" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- package 2 -->
+        <article class="card package">
+          <div class="media">
+            <img loading="lazy" src="https://picsum.photos/seed/p2/640/420" alt="Omkareshwar package">
+            <div class="badge bg-warning">2N</div>
+          </div>
+          <div class="content">
+            <h3>Omkareshwar Darshan — 2N</h3>
+            <p class="muted">Narmada river experience & temple rituals</p>
+            <div class="meta">
+              <div class="price">₹5,999</div>
+              <a class="btn btn-sm btn-primary" href="#">View</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- package 3 -->
+        <article class="card package">
+          <div class="media">
+            <img loading="lazy" src="https://picsum.photos/seed/p3/640/420" alt="Spiritual circuit">
+          </div>
+          <div class="content">
+            <h3>Spiritual Circuit — 5N</h3>
+            <p class="muted">Ujjain + Omkareshwar + Maheshwar • All inclusive</p>
+            <div class="meta">
+              <div class="price">₹12,499</div>
+              <a class="btn btn-sm btn-primary" href="#">View</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="section container">
+      <h2 class="section-title">Browse by Category</h2>
+      <div class="grid categories">
+        <a class="cat">
+          <img loading="lazy" src="https://picsum.photos/seed/cat1/420/300" alt="Pilgrimage">
+          <h4>Pilgrimage</h4>
+        </a>
+        <a class="cat">
+          <img loading="lazy" src="https://picsum.photos/seed/cat2/420/300" alt="Adventure">
+          <h4>Adventure</h4>
+        </a>
+        <a class="cat">
+          <img loading="lazy" src="https://picsum.photos/seed/cat3/420/300" alt="Luxury">
+          <h4>Luxury</h4>
+        </a>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS (mini-carousel) -->
+    <section id="testimonials" class="section container">
+      <h2 class="section-title">What our customers say</h2>
+
+      <div class="testi-carousel" data-autoplay="true" data-interval="5000">
+        <div class="t-slides" data-t-slides>
+          <blockquote class="testi">
+            <p>Seamless booking and amazing hospitality. Highly recommend!</p>
+            <footer>- Priya Sharma</footer>
+          </blockquote>
+          <blockquote class="testi">
+            <p>Our pilgrimage was well-organized, comfortable, and memorable.</p>
+            <footer>- Rajesh Gupta</footer>
+          </blockquote>
+          <blockquote class="testi">
+            <p>Best travel experience in Ujjain! I’ll book again soon.</p>
+            <footer>- Ananya Mehta</footer>
+          </blockquote>
+        </div>
+        <div class="testi-controls">
+          <button class="t-prev" aria-label="Previous testimonial">‹</button>
+          <button class="t-next" aria-label="Next testimonial">›</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta container">
+      <div class="cta-card">
+        <h2>Ready to start your spiritual journey?</h2>
+        <p class="muted">We handle logistics — you enjoy the experience. Secure payments & verified partners.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#packages">Book Now</a>
+          <a class="btn btn-ghost" href="#contact">Talk to an agent</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="footer">
+      <div class="container footer-inner">
+        <div class="brand">Ujjain<span>TO</span></div>
+        <div class="footer-links">
+          <a href="#">Terms</a>
+          <a href="#">Privacy</a>
+          <a href="#">Support</a>
+        </div>
+        <small>© 2025 Ujjain Tour Operator — All rights reserved</small>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Minimal JS: mobile drawer + carousels (touch + nav + autoplay) -->
+  <script>
+  (function(){
+    /* Mobile drawer */
+    const hamburger = document.getElementById('hamburger');
+    const drawer = document.getElementById('mobileDrawer');
+    const drawerClose = document.getElementById('drawerClose');
+    hamburger.addEventListener('click', ()=> { drawer.setAttribute('aria-hidden','false'); document.body.classList.add('no-scroll'); });
+    drawerClose.addEventListener('click', ()=> { drawer.setAttribute('aria-hidden','true'); document.body.classList.remove('no-scroll'); });
+
+    /* Generic carousel constructor */
+    function Carousel(root, opts = {}) {
+      this.root = root;
+      this.slidesWrap = root.querySelector('[data-slides]');
+      this.slides = Array.from(this.slidesWrap.children);
+      this.total = this.slides.length;
+      this.index = 0;
+      this.interval = parseInt(root.dataset.interval) || opts.interval || 4000;
+      this.autoplay = root.dataset.autoplay !== 'false';
+      // create dots
+      this.dots = root.querySelector('.carousel-dots');
+      if (this.dots) {
+        this.slides.forEach((s,i)=>{
+          const d = document.createElement('button');
+          d.className = 'dot';
+          d.setAttribute('aria-label','Go to slide '+(i+1));
+          d.addEventListener('click', ()=> this.go(i));
+          this.dots.appendChild(d);
+        });
+        this.updateDots();
+      }
+
+      // controls
+      const prev = root.querySelector('.prev');
+      const next = root.querySelector('.next');
+      if (prev) prev.addEventListener('click', ()=> this.prev());
+      if (next) next.addEventListener('click', ()=> this.next());
+
+      // touch support
+      let startX = 0, deltaX = 0, dragging=false;
+      this.slidesWrap.addEventListener('touchstart', (e)=> { startX = e.touches[0].clientX; dragging = true; if(this.timer) this.pause(); });
+      this.slidesWrap.addEventListener('touchmove', (e)=> { if(!dragging) return; deltaX = e.touches[0].clientX - startX; this.slidesWrap.style.transform = `translateX(calc(${-this.index * 100}% + ${deltaX}px))`; });
+      this.slidesWrap.addEventListener('touchend', (e)=> { dragging=false; if(Math.abs(deltaX) > 50) { if(deltaX>0) this.prev(); else this.next(); } else this.go(this.index); deltaX=0; if(this.autoplay) this.play(); });
+
+      // hover pause
+      root.addEventListener('mouseenter', ()=> this.pause());
+      root.addEventListener('mouseleave', ()=> this.play());
+
+      if(this.autoplay) this.play();
+      this.go(0);
+    }
+    Carousel.prototype.updateDots = function(){
+      if(!this.dots) return;
+      Array.from(this.dots.children).forEach((d,i)=> d.classList.toggle('active', i===this.index));
+    };
+    Carousel.prototype.go = function(i){
+      this.index = (i + this.total) % this.total;
+      this.slidesWrap.style.transform = `translateX(-${this.index * 100}%)`;
+      // accessibility
+      this.slides.forEach((s, idx)=> s.setAttribute('aria-hidden', idx!==this.index));
+      this.updateDots();
+    };
+    Carousel.prototype.next = function(){ this.go(this.index+1); };
+    Carousel.prototype.prev = function(){ this.go(this.index-1); };
+    Carousel.prototype.play = function(){ this.timer = setInterval(()=> this.next(), this.interval); };
+    Carousel.prototype.pause = function(){ clearInterval(this.timer); };
+
+    // init hero carousel
+    document.querySelectorAll('.carousel').forEach(c=> new Carousel(c));
+
+    // testimonials (simpler)
+    document.querySelectorAll('.testi-carousel').forEach(tc=>{
+      const wrap = tc.querySelector('[data-t-slides]');
+      const slides = Array.from(wrap.children);
+      let idx = 0;
+      const total = slides.length;
+      const interval = parseInt(tc.dataset.interval) || 4500;
+      const next = tc.querySelector('.t-next');
+      const prev = tc.querySelector('.t-prev');
+      function show(i){
+        idx = (i + total) % total;
+        wrap.style.transform = `translateX(-${idx * 100}%)`;
+      }
+      if(next) next.addEventListener('click', ()=> show(idx+1));
+      if(prev) prev.addEventListener('click', ()=> show(idx-1));
+      // touch
+      let sx=0, dx=0;
+      wrap.addEventListener('touchstart', e=> sx=e.touches[0].clientX);
+      wrap.addEventListener('touchend', e=> { dx = e.changedTouches[0].clientX - sx; if(dx > 40) show(idx-1); else if(dx < -40) show(idx+1); });
+      let tt = setInterval(()=> show(idx+1), interval);
+      tc.addEventListener('mouseenter', ()=> clearInterval(tt));
+      tc.addEventListener('mouseleave', ()=> tt = setInterval(()=> show(idx+1), interval));
+      show(0);
+    });
+
+    // optional: search button (placeholder)
+    document.getElementById('searchBtn').addEventListener('click', ()=> {
+      // integrate with your search logic / router
+      alert('Hook your search action here!');
+    });
+
+    // prevent body scroll when drawer open
+    const observer = new MutationObserver(()=> {
+      if(drawer.getAttribute('aria-hidden') === 'false') document.body.classList.add('no-scroll');
+      else document.body.classList.remove('no-scroll');
+    });
+    observer.observe(drawer, { attributes:true, attributeFilter:['aria-hidden'] });
+
+  })();
+  </script>
+</body>
+</html>
